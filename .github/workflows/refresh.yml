@@ -1,0 +1,36 @@
+name: Refresh feed snapshot
+
+# The live endpoint is the source of truth; this keeps the snapshot
+# committed in this repository (consumer-health-data.json) current.
+# The site feed refreshes weekly (the NY Fed figures quarterly), so a
+# daily check is more than enough — most runs find no change and exit.
+
+on:
+  schedule:
+    - cron: "23 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch the live feed
+        run: |
+          curl -fsSL "https://trifectasignals.com/consumer-health-data.json" -o consumer-health-data.json.tmp
+          python3 -c "import json; json.load(open('consumer-health-data.json.tmp'))"
+          mv consumer-health-data.json.tmp consumer-health-data.json
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- consumer-health-data.json; then
+            echo "Snapshot already current."
+            exit 0
+          fi
+          git config user.name "trifectasignals"
+          git config user.email "support@trifectasignals.com"
+          git add consumer-health-data.json
+          git commit -m "Refresh feed snapshot ($(date -u +%F))"
+          git push
