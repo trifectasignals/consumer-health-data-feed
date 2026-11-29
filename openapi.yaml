@@ -1,0 +1,205 @@
+openapi: 3.0.3
+info:
+  title: Trifecta Signals — Free Market Feeds
+  version: 1.0.0
+  description: 'Trifecta Signals publishes free data feeds, served as plain JSON over HTTPS — no key, no signup.
+
+
+    **Trifecta Consumer Health Statistics** (`/consumer-health-data.json`): 43 statistics on the U.S.
+    household — debt, delinquency, income, saving, jobs, sentiment and credit conditions — each as
+    published by its source agency (the New York Fed, the Federal Reserve, BEA, BLS, Freddie Mac,
+    EIA and the University of Michigan), with the full history of the 34 FRED-carried statistics.
+    The file is rebuilt weekly; each statistic carries its own as-of period. Field reference and
+    examples: https://github.com/trifectasignals/consumer-health-data-feed
+
+
+    Every Trifecta feed is documented on the API page: https://trifectasignals.com/api
+
+
+    Terms: the feed is free to read and display with a visible credit — "Consumer Health Statistics
+    by Trifecta Signals" linking to https://trifectasignals.com/consumer-health. The statistics are
+    the work of their source agencies and are provided as published, as-is, without warranty, and
+    are not financial advice.'
+  contact:
+    name: Trifecta Signals
+    url: https://trifectasignals.com
+    email: support@trifectasignals.com
+  license:
+    name: Free to display with visible credit (see description)
+    url: https://trifectasignals.com/consumer-health
+servers:
+- url: https://trifectasignals.com
+  description: Production
+tags:
+- name: Consumer Health Statistics
+  description: The U.S. household statistics pack — current values and histories.
+paths:
+  /consumer-health-data.json:
+    get:
+      tags:
+      - Consumer Health Statistics
+      summary: All 43 consumer-health statistics with current values and histories
+      description: 'Returns the current value, formatted value, unit, as-of period, source and
+        frequency of all 43 statistics on the Consumer Health page, plus the full history of the
+        34 FRED-carried statistics (7,717 date/value points in total).
+
+        '
+      operationId: getConsumerHealthData
+      responses:
+        '200':
+          description: The current Consumer Health Statistics feed payload.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ConsumerHealthDataFeed'
+              example:
+                feed: Trifecta Consumer Health Statistics
+                url: https://trifectasignals.com/consumer-health
+                endpoint: https://trifectasignals.com/consumer-health-data.json
+                generatedAt: '2026-11-29T22:57:00Z'
+                statistics:
+                - key: total-debt
+                  name: Total Household Debt
+                  section: The Debt Levels
+                  value: 19.105
+                  valueFormatted: $19.11T
+                  unit: trillions of USD
+                  asOf: '2026-09-30'
+                  asOfLabel: Q3 2026
+                  source: NY Fed Household Debt and Credit
+                  frequency: quarterly
+                - key: unemployment
+                  name: Unemployment Rate
+                  section: Employment
+                  value: 4.1
+                  valueFormatted: 4.1%
+                  unit: percent
+                  asOf: '2026-10-01'
+                  asOfLabel: Oct 2026
+                  source: BLS via FRED UNRATE
+                  frequency: monthly
+                  seriesId: UNRATE
+components:
+  schemas:
+    ConsumerHealthDataFeed:
+      type: object
+      description: The Consumer Health Statistics feed payload.
+      properties:
+        feed:
+          type: string
+          description: Feed name.
+          example: Trifecta Consumer Health Statistics
+        url:
+          type: string
+          format: uri
+          description: URL of the Consumer Health page.
+          example: https://trifectasignals.com/consumer-health
+        endpoint:
+          type: string
+          format: uri
+          description: URL of this feed.
+          example: https://trifectasignals.com/consumer-health-data.json
+        generatedAt:
+          type: string
+          description: When the file was generated (ISO 8601, UTC).
+          example: '2026-11-29T22:57:00Z'
+        note:
+          type: string
+          description: A note that values are as published by the source agencies, which revise their figures on their own schedules.
+        statistics:
+          type: array
+          description: The 43 statistics, in the Consumer Health page's order.
+          items:
+            $ref: '#/components/schemas/Statistic'
+      required:
+      - feed
+      - url
+      - endpoint
+      - generatedAt
+      - note
+      - statistics
+    Statistic:
+      type: object
+      description: One statistic on the Consumer Health page.
+      properties:
+        key:
+          type: string
+          description: Stable identifier, e.g. `total-debt`, `unemployment`, `mortgage-rate`.
+          example: total-debt
+        name:
+          type: string
+          description: Display name.
+          example: Total Household Debt
+        section:
+          type: string
+          description: 'The page section: The Debt Levels, Delinquency & Stress, Debt vs Income & Savings, Employment, Spending & Discretionary, or Credit Conditions.'
+          example: The Debt Levels
+        value:
+          type: number
+          description: The current value, in the statistic's own unit.
+          example: 19.105
+        valueFormatted:
+          type: string
+          description: The value as displayed on the page.
+          example: $19.11T
+        unit:
+          type: string
+          description: The unit of `value`.
+          example: trillions of USD
+        asOf:
+          type: string
+          description: The observation date of the current value (YYYY-MM-DD).
+          example: '2026-09-30'
+        asOfLabel:
+          type: string
+          description: The period as displayed on the page.
+          example: Q3 2026
+        source:
+          type: string
+          description: The publishing source.
+          example: NY Fed Household Debt and Credit
+        frequency:
+          type: string
+          description: '`weekly`, `monthly`, `quarterly` or `annual`.'
+          example: quarterly
+        sourceUrl:
+          type: string
+          format: uri
+          description: The source's page for the statistic (the FRED series page, or the NY Fed HHDC page).
+          example: https://www.newyorkfed.org/microeconomics/hhdc
+        seriesId:
+          type: string
+          description: The FRED series id; present on the 34 FRED-carried statistics.
+          example: UNRATE
+        history:
+          type: array
+          description: The statistic's history; present on the 34 FRED-carried statistics.
+          items:
+            $ref: '#/components/schemas/HistoryPoint'
+      required:
+      - key
+      - name
+      - section
+      - value
+      - valueFormatted
+      - unit
+      - asOf
+      - asOfLabel
+      - source
+      - frequency
+      - sourceUrl
+    HistoryPoint:
+      type: object
+      description: One dated observation in a statistic's history.
+      properties:
+        date:
+          type: string
+          description: The observation date (YYYY-MM-DD).
+          example: '2026-10-01'
+        value:
+          type: number
+          description: The observed value.
+          example: 4.1
+      required:
+      - date
+      - value
