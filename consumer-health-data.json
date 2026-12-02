@@ -2,7 +2,7 @@
  "feed": "Trifecta Consumer Health Statistics",
  "url": "https://trifectasignals.com/consumer-health",
  "endpoint": "https://trifectasignals.com/consumer-health-data.json",
- "generatedAt": "2026-11-30T23:10:07Z",
+ "generatedAt": "2026-12-02T00:21:38Z",
  "note": "Values are as published by the source agencies and are the latest published observations; the agencies revise their figures on their own schedules.",
  "statistics": [
   {
@@ -113,11 +113,11 @@
    "key": "card-delinquency",
    "name": "Credit Card Delinquency",
    "section": "Delinquency & Stress",
-   "value": 2.85,
-   "valueFormatted": "2.85%",
+   "value": 2.83,
+   "valueFormatted": "2.83%",
    "unit": "percent",
-   "asOf": "2026-04-01",
-   "asOfLabel": "Q2 2026",
+   "asOf": "2026-07-01",
+   "asOfLabel": "Q3 2026",
    "source": "Federal Reserve via FRED DRCCLACBS",
    "frequency": "quarterly",
    "seriesId": "DRCCLACBS",
@@ -533,11 +533,11 @@
     },
     {
      "date": "2025-07-01",
-     "value": 2.99
+     "value": 2.98
     },
     {
      "date": "2025-10-01",
-     "value": 2.95
+     "value": 2.94
     },
     {
      "date": "2026-01-01",
@@ -546,6 +546,10 @@
     {
      "date": "2026-04-01",
      "value": 2.85
+    },
+    {
+     "date": "2026-07-01",
+     "value": 2.83
     }
    ]
   },
@@ -556,8 +560,8 @@
    "value": 2.62,
    "valueFormatted": "2.62%",
    "unit": "percent",
-   "asOf": "2026-04-01",
-   "asOfLabel": "Q2 2026",
+   "asOf": "2026-07-01",
+   "asOfLabel": "Q3 2026",
    "source": "Federal Reserve via FRED DRCLACBS",
    "frequency": "quarterly",
    "seriesId": "DRCLACBS",
@@ -985,6 +989,10 @@
     },
     {
      "date": "2026-04-01",
+     "value": 2.63
+    },
+    {
+     "date": "2026-07-01",
      "value": 2.62
     }
    ]
@@ -993,11 +1001,11 @@
    "key": "mortgage-delinquency",
    "name": "Residential Mortgage Delinquency",
    "section": "Delinquency & Stress",
-   "value": 1.86,
-   "valueFormatted": "1.86%",
+   "value": 1.81,
+   "valueFormatted": "1.81%",
    "unit": "percent",
-   "asOf": "2026-04-01",
-   "asOfLabel": "Q2 2026",
+   "asOf": "2026-07-01",
+   "asOfLabel": "Q3 2026",
    "source": "Federal Reserve via FRED DRSFRMACBS",
    "frequency": "quarterly",
    "seriesId": "DRSFRMACBS",
@@ -1417,7 +1425,7 @@
     },
     {
      "date": "2025-10-01",
-     "value": 1.79
+     "value": 1.8
     },
     {
      "date": "2026-01-01",
@@ -1425,7 +1433,11 @@
     },
     {
      "date": "2026-04-01",
-     "value": 1.86
+     "value": 1.85
+    },
+    {
+     "date": "2026-07-01",
+     "value": 1.81
     }
    ]
   },
@@ -1433,11 +1445,11 @@
    "key": "charge-off-rate",
    "name": "Credit Card Charge-Off Rate",
    "section": "Delinquency & Stress",
-   "value": 3.82,
-   "valueFormatted": "3.82%",
+   "value": 3.64,
+   "valueFormatted": "3.64%",
    "unit": "percent",
-   "asOf": "2026-04-01",
-   "asOfLabel": "Q2 2026",
+   "asOf": "2026-07-01",
+   "asOfLabel": "Q3 2026",
    "source": "Federal Reserve via FRED CORCCACBS",
    "frequency": "quarterly",
    "seriesId": "CORCCACBS",
@@ -1853,19 +1865,23 @@
     },
     {
      "date": "2025-07-01",
-     "value": 4.18
+     "value": 4.17
     },
     {
      "date": "2025-10-01",
-     "value": 4.09
+     "value": 4.08
     },
     {
      "date": "2026-01-01",
-     "value": 3.82
+     "value": 3.84
     },
     {
      "date": "2026-04-01",
      "value": 3.82
+    },
+    {
+     "date": "2026-07-01",
+     "value": 3.64
     }
    ]
   },
@@ -1876,8 +1892,8 @@
    "value": 1.38,
    "valueFormatted": "1.38%",
    "unit": "percent",
-   "asOf": "2026-04-01",
-   "asOfLabel": "Q2 2026",
+   "asOf": "2026-07-01",
+   "asOfLabel": "Q3 2026",
    "source": "Federal Reserve via FRED",
    "frequency": "quarterly",
    "seriesId": "DRALACBN",
@@ -2305,6 +2321,10 @@
     },
     {
      "date": "2026-04-01",
+     "value": 1.38
+    },
+    {
+     "date": "2026-07-01",
      "value": 1.38
     }
    ],
@@ -10787,11 +10807,11 @@
    "key": "job-openings",
    "name": "Job Openings",
    "section": "Employment",
-   "value": 7523.0,
-   "valueFormatted": "7.52M",
+   "value": 7739.0,
+   "valueFormatted": "7.74M",
    "unit": "thousands of openings",
-   "asOf": "2026-09-01",
-   "asOfLabel": "Sep 2026",
+   "asOf": "2026-10-01",
+   "asOfLabel": "Oct 2026",
    "source": "BLS JOLTS via FRED JTSJOL",
    "frequency": "monthly",
    "seriesId": "JTSJOL",
@@ -11599,7 +11619,11 @@
     },
     {
      "date": "2026-09-01",
-     "value": 7523
+     "value": 7525
+    },
+    {
+     "date": "2026-10-01",
+     "value": 7739
     }
    ]
   },
@@ -18191,11 +18215,11 @@
    "key": "gasoline-prices",
    "name": "Average Gasoline Price",
    "section": "Spending & Discretionary",
-   "value": 3.642,
-   "valueFormatted": "$3.642",
+   "value": 3.505,
+   "valueFormatted": "$3.505",
    "unit": "USD per gallon",
-   "asOf": "2026-11-23",
-   "asOfLabel": "Week ending Nov 23, 2026",
+   "asOf": "2026-11-30",
+   "asOfLabel": "Week ending Nov 30, 2026",
    "source": "EIA via FRED GASREGW",
    "frequency": "weekly",
    "seriesId": "GASREGW",
@@ -20684,6 +20708,10 @@
     {
      "date": "2026-11-23",
      "value": 3.642
+    },
+    {
+     "date": "2026-11-30",
+     "value": 3.505
     }
    ]
   },
@@ -20691,11 +20719,11 @@
    "key": "diesel-prices",
    "name": "Average Diesel Price",
    "section": "Spending & Discretionary",
-   "value": 5.695,
-   "valueFormatted": "$5.695",
+   "value": 5.474,
+   "valueFormatted": "$5.474",
    "unit": "USD per gallon",
-   "asOf": "2026-11-23",
-   "asOfLabel": "Week ending Nov 23, 2026",
+   "asOf": "2026-11-30",
+   "asOfLabel": "Week ending Nov 30, 2026",
    "source": "EIA via FRED GASDESW",
    "frequency": "weekly",
    "seriesId": "GASDESW",
@@ -23184,6 +23212,10 @@
     {
      "date": "2026-11-23",
      "value": 5.695
+    },
+    {
+     "date": "2026-11-30",
+     "value": 5.474
     }
    ]
   },
