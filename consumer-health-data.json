@@ -2,7 +2,7 @@
  "feed": "Trifecta Consumer Health Statistics",
  "url": "https://trifectasignals.com/consumer-health",
  "endpoint": "https://trifectasignals.com/consumer-health-data.json",
- "generatedAt": "2026-12-06T07:08:12Z",
+ "generatedAt": "2026-12-06T23:29:46Z",
  "note": "Values are as published by the source agencies and are the latest published observations; the agencies revise their figures on their own schedules.",
  "statistics": [
   {
@@ -6662,11 +6662,11 @@
    "key": "unemployment",
    "name": "Unemployment Rate",
    "section": "Employment",
-   "value": 4.1,
-   "valueFormatted": "4.1%",
+   "value": 4.0,
+   "valueFormatted": "4.0%",
    "unit": "percent",
-   "asOf": "2026-10-01",
-   "asOfLabel": "Oct 2026",
+   "asOf": "2026-11-01",
+   "asOfLabel": "Nov 2026",
    "source": "BLS via FRED UNRATE",
    "frequency": "monthly",
    "seriesId": "UNRATE",
@@ -7475,6 +7475,10 @@
     {
      "date": "2026-10-01",
      "value": 4.1
+    },
+    {
+     "date": "2026-11-01",
+     "value": 4
     }
    ]
   },
@@ -7482,11 +7486,11 @@
    "key": "payrolls",
    "name": "Nonfarm Payrolls",
    "section": "Employment",
-   "value": 165000.0,
-   "valueFormatted": "+165,000",
+   "value": -6000.0,
+   "valueFormatted": "-6,000",
    "unit": "jobs (monthly change)",
-   "asOf": "2026-10-01",
-   "asOfLabel": "Oct 2026",
+   "asOf": "2026-11-01",
+   "asOfLabel": "Nov 2026",
    "source": "BLS via FRED PAYEMS",
    "frequency": "monthly",
    "seriesId": "PAYEMS",
@@ -8294,11 +8298,15 @@
     },
     {
      "date": "2026-09-01",
-     "value": 159128
+     "value": 159071
     },
     {
      "date": "2026-10-01",
-     "value": 159293
+     "value": 159215
+    },
+    {
+     "date": "2026-11-01",
+     "value": 159209
     }
    ],
    "note": "Chart plots the employment level. The card headline shows the latest monthly change."
@@ -8307,11 +8315,11 @@
    "key": "jobless-claims",
    "name": "Initial Jobless Claims",
    "section": "Employment",
-   "value": 189000.0,
-   "valueFormatted": "189,000",
+   "value": 181000.0,
+   "valueFormatted": "181,000",
    "unit": "claims per week",
-   "asOf": "2026-11-21",
-   "asOfLabel": "Week ending Nov 21, 2026",
+   "asOf": "2026-11-28",
+   "asOfLabel": "Week ending Nov 28, 2026",
    "source": "U.S. Dept. of Labor via FRED ICSA",
    "frequency": "weekly",
    "seriesId": "ICSA",
@@ -10799,7 +10807,11 @@
     },
     {
      "date": "2026-11-21",
-     "value": 189000
+     "value": 191000
+    },
+    {
+     "date": "2026-11-28",
+     "value": 181000
     }
    ]
   },
@@ -11631,11 +11643,11 @@
    "key": "participation",
    "name": "Labor Force Participation",
    "section": "Employment",
-   "value": 61.9,
-   "valueFormatted": "61.9%",
+   "value": 61.8,
+   "valueFormatted": "61.8%",
    "unit": "percent",
-   "asOf": "2026-10-01",
-   "asOfLabel": "Oct 2026",
+   "asOf": "2026-11-01",
+   "asOfLabel": "Nov 2026",
    "source": "BLS via FRED CIVPART",
    "frequency": "monthly",
    "seriesId": "CIVPART",
@@ -12444,6 +12456,10 @@
     {
      "date": "2026-10-01",
      "value": 61.9
+    },
+    {
+     "date": "2026-11-01",
+     "value": 61.8
     }
    ]
   },
@@ -12451,11 +12467,11 @@
    "key": "hourly-earnings",
    "name": "Average Hourly Earnings",
    "section": "Employment",
-   "value": 38.0,
-   "valueFormatted": "$38.00",
+   "value": 38.1,
+   "valueFormatted": "$38.10",
    "unit": "USD per hour",
-   "asOf": "2026-10-01",
-   "asOfLabel": "Oct 2026",
+   "asOf": "2026-11-01",
+   "asOfLabel": "Nov 2026",
    "source": "BLS via FRED CES0500000003",
    "frequency": "monthly",
    "seriesId": "CES0500000003",
@@ -13263,11 +13279,15 @@
     },
     {
      "date": "2026-09-01",
-     "value": 37.86
+     "value": 37.88
     },
     {
      "date": "2026-10-01",
-     "value": 38
+     "value": 38.02
+    },
+    {
+     "date": "2026-11-01",
+     "value": 38.1
     }
    ]
   },
@@ -13275,11 +13295,11 @@
    "key": "unemployment-duration",
    "name": "Mean Duration of Unemployment",
    "section": "Employment",
-   "value": 27.1,
-   "valueFormatted": "27.1 wks",
+   "value": 27.4,
+   "valueFormatted": "27.4 wks",
    "unit": "weeks",
-   "asOf": "2026-10-01",
-   "asOfLabel": "Oct 2026",
+   "asOf": "2026-11-01",
+   "asOfLabel": "Nov 2026",
    "source": "BLS via FRED UEMPMEAN",
    "frequency": "monthly",
    "seriesId": "UEMPMEAN",
@@ -14088,6 +14108,10 @@
     {
      "date": "2026-10-01",
      "value": 27.1
+    },
+    {
+     "date": "2026-11-01",
+     "value": 27.4
     }
    ]
   },
@@ -15743,11 +15767,11 @@
    "key": "vehicle-sales",
    "name": "Light Vehicle Sales",
    "section": "Spending & Discretionary",
-   "value": 16.058,
-   "valueFormatted": "16.06M",
+   "value": 16.213,
+   "valueFormatted": "16.21M",
    "unit": "millions of units, annual rate",
-   "asOf": "2026-10-01",
-   "asOfLabel": "Oct 2026",
+   "asOf": "2026-11-01",
+   "asOfLabel": "Nov 2026",
    "source": "BEA via FRED TOTALSA",
    "frequency": "monthly",
    "seriesId": "TOTALSA",
@@ -16555,11 +16579,15 @@
     },
     {
      "date": "2026-09-01",
-     "value": 16.413
+     "value": 16.444
     },
     {
      "date": "2026-10-01",
-     "value": 16.058
+     "value": 16.139
+    },
+    {
+     "date": "2026-11-01",
+     "value": 16.213
     }
    ]
   },
@@ -26574,8 +26602,8 @@
    "value": 7.21,
    "valueFormatted": "7.21%",
    "unit": "percent",
-   "asOf": "2026-11-25",
-   "asOfLabel": "Week ending Nov 25, 2026",
+   "asOf": "2026-12-03",
+   "asOfLabel": "Week ending Dec 3, 2026",
    "source": "Freddie Mac PMMS via FRED MORTGAGE30US",
    "frequency": "weekly",
    "seriesId": "MORTGAGE30US",
@@ -29064,6 +29092,10 @@
     {
      "date": "2026-11-25",
      "value": 7.21
+    },
+    {
+     "date": "2026-12-03",
+     "value": 7.21
     }
    ]
   },
@@ -29071,11 +29103,11 @@
    "key": "mortgage-rate-15",
    "name": "15-Year Fixed Mortgage Rate",
    "section": "Credit Conditions",
-   "value": 6.54,
-   "valueFormatted": "6.54%",
+   "value": 6.5,
+   "valueFormatted": "6.50%",
    "unit": "percent",
-   "asOf": "2026-11-25",
-   "asOfLabel": "Week ending Nov 25, 2026",
+   "asOf": "2026-12-03",
+   "asOfLabel": "Week ending Dec 3, 2026",
    "source": "Freddie Mac PMMS via FRED MORTGAGE15US",
    "frequency": "weekly",
    "seriesId": "MORTGAGE15US",
@@ -31564,6 +31596,10 @@
     {
      "date": "2026-11-25",
      "value": 6.54
+    },
+    {
+     "date": "2026-12-03",
+     "value": 6.5
     }
    ]
   }
