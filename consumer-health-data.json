@@ -2,7 +2,7 @@
  "feed": "Trifecta Consumer Health Statistics",
  "url": "https://trifectasignals.com/consumer-health",
  "endpoint": "https://trifectasignals.com/consumer-health-data.json",
- "generatedAt": "2026-12-09T17:00:15Z",
+ "generatedAt": "2026-12-11T02:14:46Z",
  "note": "Values are as published by the source agencies and are the latest published observations; the agencies revise their figures on their own schedules.",
  "statistics": [
   {
@@ -8315,11 +8315,11 @@
    "key": "jobless-claims",
    "name": "Initial Jobless Claims",
    "section": "Employment",
-   "value": 181000.0,
-   "valueFormatted": "181,000",
+   "value": 193000.0,
+   "valueFormatted": "193,000",
    "unit": "claims per week",
-   "asOf": "2026-11-28",
-   "asOfLabel": "Week ending Nov 28, 2026",
+   "asOf": "2026-12-05",
+   "asOfLabel": "Week ending Dec 5, 2026",
    "source": "U.S. Dept. of Labor via FRED ICSA",
    "frequency": "weekly",
    "seriesId": "ICSA",
@@ -10812,6 +10812,10 @@
     {
      "date": "2026-11-28",
      "value": 181000
+    },
+    {
+     "date": "2026-12-05",
+     "value": 193000
     }
    ]
   },
@@ -23259,11 +23263,11 @@
    "key": "consumer-credit",
    "name": "Total Consumer Credit",
    "section": "Credit Conditions",
-   "value": 5224416.0,
+   "value": 5224398.15,
    "valueFormatted": "$5.22T",
    "unit": "millions of USD",
-   "asOf": "2026-09-01",
-   "asOfLabel": "Sep 2026",
+   "asOf": "2026-10-01",
+   "asOfLabel": "Oct 2026",
    "source": "Federal Reserve G.19 via FRED TOTALSL",
    "frequency": "monthly",
    "seriesId": "TOTALSL",
@@ -24072,6 +24076,10 @@
     {
      "date": "2026-09-01",
      "value": 5224416
+    },
+    {
+     "date": "2026-10-01",
+     "value": 5224398.15
     }
    ]
   },
@@ -24079,11 +24087,11 @@
    "key": "revolving-credit",
    "name": "Revolving Credit",
    "section": "Credit Conditions",
-   "value": 1368453.0,
-   "valueFormatted": "$1.37T",
+   "value": 1361299.66,
+   "valueFormatted": "$1.36T",
    "unit": "millions of USD",
-   "asOf": "2026-09-01",
-   "asOfLabel": "Sep 2026",
+   "asOf": "2026-10-01",
+   "asOfLabel": "Oct 2026",
    "source": "Federal Reserve G.19 via FRED REVOLSL",
    "frequency": "monthly",
    "seriesId": "REVOLSL",
@@ -24892,6 +24900,10 @@
     {
      "date": "2026-09-01",
      "value": 1368453
+    },
+    {
+     "date": "2026-10-01",
+     "value": 1361299.66
     }
    ]
   },
@@ -24899,11 +24911,11 @@
    "key": "nonrevolving-credit",
    "name": "Nonrevolving Credit",
    "section": "Credit Conditions",
-   "value": 3855963.0,
+   "value": 3863098.49,
    "valueFormatted": "$3.86T",
    "unit": "millions of USD",
-   "asOf": "2026-09-01",
-   "asOfLabel": "Sep 2026",
+   "asOf": "2026-10-01",
+   "asOfLabel": "Oct 2026",
    "source": "Federal Reserve G.19 via FRED NONREVSL",
    "frequency": "monthly",
    "seriesId": "NONREVSL",
@@ -25712,6 +25724,10 @@
     {
      "date": "2026-09-01",
      "value": 3855963
+    },
+    {
+     "date": "2026-10-01",
+     "value": 3863098.49
     }
    ]
   },
@@ -26607,11 +26623,11 @@
    "key": "mortgage-rate",
    "name": "30-Year Fixed Mortgage Rate",
    "section": "Credit Conditions",
-   "value": 7.21,
-   "valueFormatted": "7.21%",
+   "value": 7.23,
+   "valueFormatted": "7.23%",
    "unit": "percent",
-   "asOf": "2026-12-03",
-   "asOfLabel": "Week ending Dec 3, 2026",
+   "asOf": "2026-12-10",
+   "asOfLabel": "Week ending Dec 10, 2026",
    "source": "Freddie Mac PMMS via FRED MORTGAGE30US",
    "frequency": "weekly",
    "seriesId": "MORTGAGE30US",
@@ -29104,6 +29120,10 @@
     {
      "date": "2026-12-03",
      "value": 7.21
+    },
+    {
+     "date": "2026-12-10",
+     "value": 7.23
     }
    ]
   },
@@ -29111,11 +29131,11 @@
    "key": "mortgage-rate-15",
    "name": "15-Year Fixed Mortgage Rate",
    "section": "Credit Conditions",
-   "value": 6.5,
-   "valueFormatted": "6.50%",
+   "value": 6.51,
+   "valueFormatted": "6.51%",
    "unit": "percent",
-   "asOf": "2026-12-03",
-   "asOfLabel": "Week ending Dec 3, 2026",
+   "asOf": "2026-12-10",
+   "asOfLabel": "Week ending Dec 10, 2026",
    "source": "Freddie Mac PMMS via FRED MORTGAGE15US",
    "frequency": "weekly",
    "seriesId": "MORTGAGE15US",
@@ -31608,6 +31628,10 @@
     {
      "date": "2026-12-03",
      "value": 6.5
+    },
+    {
+     "date": "2026-12-10",
+     "value": 6.51
     }
    ]
   }
