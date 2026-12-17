@@ -2,7 +2,7 @@
  "feed": "Trifecta Consumer Health Statistics",
  "url": "https://trifectasignals.com/consumer-health",
  "endpoint": "https://trifectasignals.com/consumer-health-data.json",
- "generatedAt": "2026-12-16T05:48:41Z",
+ "generatedAt": "2026-12-16T17:02:29Z",
  "note": "Values are as published by the source agencies and are the latest published observations; the agencies revise their figures on their own schedules.",
  "statistics": [
   {
