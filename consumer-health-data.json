@@ -2,7 +2,7 @@
  "feed": "Trifecta Consumer Health Statistics",
  "url": "https://trifectasignals.com/consumer-health",
  "endpoint": "https://trifectasignals.com/consumer-health-data.json",
- "generatedAt": "2026-12-16T17:02:29Z",
+ "generatedAt": "2026-12-18T01:06:14Z",
  "note": "Values are as published by the source agencies and are the latest published observations; the agencies revise their figures on their own schedules.",
  "statistics": [
   {
@@ -2334,11 +2334,11 @@
    "key": "debt-service-ratio",
    "name": "Debt Service Ratio",
    "section": "Debt vs Income & Savings",
-   "value": 11.111439,
-   "valueFormatted": "11.11%",
+   "value": 11.06767,
+   "valueFormatted": "11.07%",
    "unit": "percent of disposable personal income",
-   "asOf": "2026-04-01",
-   "asOfLabel": "Q2 2026",
+   "asOf": "2026-07-01",
+   "asOfLabel": "Q3 2026",
    "source": "Federal Reserve via FRED TDSP",
    "frequency": "quarterly",
    "seriesId": "TDSP",
@@ -2602,91 +2602,95 @@
     },
     {
      "date": "2021-01-01",
-     "value": 9.051457
+     "value": 9.056104
     },
     {
      "date": "2021-04-01",
-     "value": 9.841025
+     "value": 9.852647
     },
     {
      "date": "2021-07-01",
-     "value": 10.009597
+     "value": 9.998514
     },
     {
      "date": "2021-10-01",
-     "value": 10.228796
+     "value": 10.211429
     },
     {
      "date": "2022-01-01",
-     "value": 10.472393
+     "value": 10.467237
     },
     {
      "date": "2022-04-01",
-     "value": 10.684739
+     "value": 10.682893
     },
     {
      "date": "2022-07-01",
-     "value": 10.567838
+     "value": 10.568745
     },
     {
      "date": "2022-10-01",
-     "value": 10.736945
+     "value": 10.732455
     },
     {
      "date": "2023-01-01",
-     "value": 10.564109
+     "value": 10.567767
     },
     {
      "date": "2023-04-01",
-     "value": 10.577002
+     "value": 10.565989
     },
     {
      "date": "2023-07-01",
-     "value": 10.747842
+     "value": 10.70574
     },
     {
      "date": "2023-10-01",
-     "value": 11.096141
+     "value": 11.023289
     },
     {
      "date": "2024-01-01",
-     "value": 11.058908
+     "value": 11.001081
     },
     {
      "date": "2024-04-01",
-     "value": 11.01936
+     "value": 10.952345
     },
     {
      "date": "2024-07-01",
-     "value": 11.138762
+     "value": 11.070169
     },
     {
      "date": "2024-10-01",
-     "value": 11.12249
+     "value": 11.058973
     },
     {
      "date": "2025-01-01",
-     "value": 11.105386
+     "value": 11.079439
     },
     {
      "date": "2025-04-01",
-     "value": 11.124247
+     "value": 11.066987
     },
     {
      "date": "2025-07-01",
-     "value": 11.229457
+     "value": 11.171915
     },
     {
      "date": "2025-10-01",
-     "value": 11.322763
+     "value": 11.230413
     },
     {
      "date": "2026-01-01",
-     "value": 11.158929
+     "value": 11.038416
     },
     {
      "date": "2026-04-01",
-     "value": 11.111439
+     "value": 10.971883
+    },
+    {
+     "date": "2026-07-01",
+     "value": 11.06767
     }
    ]
   },
@@ -8319,11 +8323,11 @@
    "key": "jobless-claims",
    "name": "Initial Jobless Claims",
    "section": "Employment",
-   "value": 193000.0,
-   "valueFormatted": "193,000",
+   "value": 181000.0,
+   "valueFormatted": "181,000",
    "unit": "claims per week",
-   "asOf": "2026-12-05",
-   "asOfLabel": "Week ending Dec 5, 2026",
+   "asOf": "2026-12-12",
+   "asOfLabel": "Week ending Dec 12, 2026",
    "source": "U.S. Dept. of Labor via FRED ICSA",
    "frequency": "weekly",
    "seriesId": "ICSA",
@@ -10819,7 +10823,11 @@
     },
     {
      "date": "2026-12-05",
-     "value": 193000
+     "value": 195000
+    },
+    {
+     "date": "2026-12-12",
+     "value": 181000
     }
    ]
   },
@@ -14127,11 +14135,11 @@
    "key": "retail-sales",
    "name": "Retail Sales",
    "section": "Spending & Discretionary",
-   "value": 748220.0,
-   "valueFormatted": "$748.2B",
+   "value": 748738.0,
+   "valueFormatted": "$748.7B",
    "unit": "millions of USD, annual rate",
-   "asOf": "2026-10-01",
-   "asOfLabel": "Oct 2026",
+   "asOf": "2026-11-01",
+   "asOfLabel": "Nov 2026",
    "source": "Census Bureau via FRED RSAFS",
    "frequency": "monthly",
    "seriesId": "RSAFS",
@@ -14939,11 +14947,15 @@
     },
     {
      "date": "2026-09-01",
-     "value": 746637
+     "value": 746553
     },
     {
      "date": "2026-10-01",
-     "value": 748220
+     "value": 748693
+    },
+    {
+     "date": "2026-11-01",
+     "value": 748738
     }
    ]
   },
@@ -14951,11 +14963,11 @@
    "key": "food-services",
    "name": "Food Services and Drinking Places",
    "section": "Spending & Discretionary",
-   "value": 92921.0,
-   "valueFormatted": "$92.9B",
+   "value": 94059.0,
+   "valueFormatted": "$94.1B",
    "unit": "millions of USD, annual rate",
-   "asOf": "2026-10-01",
-   "asOfLabel": "Oct 2026",
+   "asOf": "2026-11-01",
+   "asOfLabel": "Nov 2026",
    "source": "Census Bureau via FRED RSFSDP",
    "frequency": "monthly",
    "seriesId": "RSFSDP",
@@ -15763,11 +15775,15 @@
     },
     {
      "date": "2026-09-01",
-     "value": 92694
+     "value": 92807
     },
     {
      "date": "2026-10-01",
-     "value": 92921
+     "value": 93301
+    },
+    {
+     "date": "2026-11-01",
+     "value": 94059
     }
    ]
   },
@@ -16579,11 +16595,11 @@
     },
     {
      "date": "2026-07-01",
-     "value": 16.596
+     "value": 16.728
     },
     {
      "date": "2026-08-01",
-     "value": 16.975
+     "value": 16.99
     },
     {
      "date": "2026-09-01",
