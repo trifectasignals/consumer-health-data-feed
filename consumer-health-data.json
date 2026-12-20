@@ -2,7 +2,7 @@
  "feed": "Trifecta Consumer Health Statistics",
  "url": "https://trifectasignals.com/consumer-health",
  "endpoint": "https://trifectasignals.com/consumer-health-data.json",
- "generatedAt": "2026-12-18T19:36:23Z",
+ "generatedAt": "2026-12-20T04:31:47Z",
  "note": "Values are as published by the source agencies and are the latest published observations; the agencies revise their figures on their own schedules.",
  "statistics": [
   {
@@ -1438,6 +1438,170 @@
     {
      "date": "2026-07-01",
      "value": 1.81
+    }
+   ]
+  },
+  {
+   "key": "fha-delinquency",
+   "name": "FHA Mortgage Delinquency",
+   "section": "Delinquency & Stress",
+   "value": 6.51,
+   "valueFormatted": "6.51%",
+   "unit": "percent",
+   "asOf": "2026-10-01",
+   "asOfLabel": "Oct 2026",
+   "source": "HUD FHA Loan Performance Trends",
+   "frequency": "monthly",
+   "seriesId": "FHASDQ",
+   "sourceUrl": "https://www.hud.gov/sites/default/files/Housing/documents/FHALPT-OCT2026.pdf",
+   "history": [
+    {
+     "date": "2023-10-01",
+     "value": 3.86
+    },
+    {
+     "date": "2023-11-01",
+     "value": 3.91
+    },
+    {
+     "date": "2023-12-01",
+     "value": 4.04
+    },
+    {
+     "date": "2024-01-01",
+     "value": 4.08
+    },
+    {
+     "date": "2024-02-01",
+     "value": 3.97
+    },
+    {
+     "date": "2024-03-01",
+     "value": 3.74
+    },
+    {
+     "date": "2024-04-01",
+     "value": 3.58
+    },
+    {
+     "date": "2024-05-01",
+     "value": 3.52
+    },
+    {
+     "date": "2024-06-01",
+     "value": 3.68
+    },
+    {
+     "date": "2024-07-01",
+     "value": 3.84
+    },
+    {
+     "date": "2024-08-01",
+     "value": 3.98
+    },
+    {
+     "date": "2024-09-01",
+     "value": 4.15
+    },
+    {
+     "date": "2024-10-01",
+     "value": 4.23
+    },
+    {
+     "date": "2024-11-01",
+     "value": 4.41
+    },
+    {
+     "date": "2024-12-01",
+     "value": 4.7
+    },
+    {
+     "date": "2025-01-01",
+     "value": 4.79
+    },
+    {
+     "date": "2025-02-01",
+     "value": 4.79
+    },
+    {
+     "date": "2025-03-01",
+     "value": 4.47
+    },
+    {
+     "date": "2025-04-01",
+     "value": 4.29
+    },
+    {
+     "date": "2025-05-01",
+     "value": 4.27
+    },
+    {
+     "date": "2025-06-01",
+     "value": 4.3
+    },
+    {
+     "date": "2025-07-01",
+     "value": 4.36
+    },
+    {
+     "date": "2025-08-01",
+     "value": 4.44
+    },
+    {
+     "date": "2025-09-01",
+     "value": 4.53
+    },
+    {
+     "date": "2025-10-01",
+     "value": 4.56
+    },
+    {
+     "date": "2025-11-01",
+     "value": 5.21
+    },
+    {
+     "date": "2025-12-01",
+     "value": 5.81
+    },
+    {
+     "date": "2026-01-01",
+     "value": 6.24
+    },
+    {
+     "date": "2026-02-01",
+     "value": 6.74
+    },
+    {
+     "date": "2026-03-01",
+     "value": 6.63
+    },
+    {
+     "date": "2026-04-01",
+     "value": 6.53
+    },
+    {
+     "date": "2026-05-01",
+     "value": 6.53
+    },
+    {
+     "date": "2026-06-01",
+     "value": 6.48
+    },
+    {
+     "date": "2026-07-01",
+     "value": 6.38
+    },
+    {
+     "date": "2026-08-01",
+     "value": 6.48
+    },
+    {
+     "date": "2026-09-01",
+     "value": 6.51
+    },
+    {
+     "date": "2026-10-01",
+     "value": 6.51
     }
    ]
   },
