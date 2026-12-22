@@ -2,7 +2,7 @@
  "feed": "Trifecta Consumer Health Statistics",
  "url": "https://trifectasignals.com/consumer-health",
  "endpoint": "https://trifectasignals.com/consumer-health-data.json",
- "generatedAt": "2026-12-20T04:31:47Z",
+ "generatedAt": "2026-12-22T00:17:31Z",
  "note": "Values are as published by the source agencies and are the latest published observations; the agencies revise their figures on their own schedules.",
  "statistics": [
   {
@@ -17607,11 +17607,11 @@
    "key": "sentiment",
    "name": "Consumer Sentiment",
    "section": "Spending & Discretionary",
-   "value": 48.0,
-   "valueFormatted": "48.0",
+   "value": 51.5,
+   "valueFormatted": "51.5",
    "unit": "index (Q1 1966 = 100)",
-   "asOf": "2026-10-01",
-   "asOfLabel": "Oct 2026",
+   "asOf": "2026-11-01",
+   "asOfLabel": "Nov 2026",
    "source": "University of Michigan via FRED UMCSENT",
    "frequency": "monthly",
    "seriesId": "UMCSENT",
@@ -18424,6 +18424,10 @@
     {
      "date": "2026-10-01",
      "value": 48
+    },
+    {
+     "date": "2026-11-01",
+     "value": 51.5
     }
    ]
   },
