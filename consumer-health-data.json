@@ -2,7 +2,7 @@
  "feed": "Trifecta Consumer Health Statistics",
  "url": "https://trifectasignals.com/consumer-health",
  "endpoint": "https://trifectasignals.com/consumer-health-data.json",
- "generatedAt": "2026-12-22T17:03:55Z",
+ "generatedAt": "2026-12-23T17:06:31Z",
  "note": "Values are as published by the source agencies and are the latest published observations; the agencies revise their figures on their own schedules.",
  "statistics": [
   {
@@ -2862,11 +2862,11 @@
    "key": "saving-rate",
    "name": "Personal Saving Rate",
    "section": "Debt vs Income & Savings",
-   "value": 4.1,
-   "valueFormatted": "4.1%",
+   "value": 4.2,
+   "valueFormatted": "4.2%",
    "unit": "percent of disposable personal income",
-   "asOf": "2026-10-01",
-   "asOfLabel": "Oct 2026",
+   "asOf": "2026-11-01",
+   "asOfLabel": "Nov 2026",
    "source": "BEA via FRED PSAVERT",
    "frequency": "monthly",
    "seriesId": "PSAVERT",
@@ -3666,19 +3666,23 @@
     },
     {
      "date": "2026-07-01",
-     "value": 4.4
+     "value": 4.5
     },
     {
      "date": "2026-08-01",
-     "value": 3.9
+     "value": 4
     },
     {
      "date": "2026-09-01",
-     "value": 3.6
+     "value": 3.7
     },
     {
      "date": "2026-10-01",
-     "value": 4.1
+     "value": 4.3
+    },
+    {
+     "date": "2026-11-01",
+     "value": 4.2
     }
    ]
   },
@@ -3686,8 +3690,8 @@
    "key": "personal-saving",
    "name": "Personal Saving",
    "section": "Debt vs Income & Savings",
-   "value": 953.204,
-   "valueFormatted": "$0.95T",
+   "value": 988.903,
+   "valueFormatted": "$0.99T",
    "unit": "billions of USD, annual rate",
    "asOf": "2026-07-01",
    "asOfLabel": "Q3 2026",
@@ -4122,7 +4126,7 @@
     },
     {
      "date": "2026-07-01",
-     "value": 953.204
+     "value": 988.903
     }
    ]
   },
@@ -4746,11 +4750,11 @@
    "key": "real-dpi",
    "name": "Real Disposable Income Per Capita",
    "section": "Debt vs Income & Savings",
-   "value": 53790.0,
-   "valueFormatted": "$53,790",
+   "value": 53921.0,
+   "valueFormatted": "$53,921",
    "unit": "chained 2017 USD per capita",
-   "asOf": "2026-10-01",
-   "asOfLabel": "Oct 2026",
+   "asOf": "2026-11-01",
+   "asOfLabel": "Nov 2026",
    "source": "BEA via FRED A229RX0",
    "frequency": "monthly",
    "seriesId": "A229RX0",
@@ -5550,19 +5554,23 @@
     },
     {
      "date": "2026-07-01",
-     "value": 53641
+     "value": 53666
     },
     {
      "date": "2026-08-01",
-     "value": 53647
+     "value": 53676
     },
     {
      "date": "2026-09-01",
-     "value": 53533
+     "value": 53534
     },
     {
      "date": "2026-10-01",
-     "value": 53790
+     "value": 53775
+    },
+    {
+     "date": "2026-11-01",
+     "value": 53921
     }
    ]
   },
@@ -6010,11 +6018,11 @@
    "key": "m2-money",
    "name": "M2 Money Stock",
    "section": "Debt vs Income & Savings",
-   "value": 23532.8,
-   "valueFormatted": "$23.53T",
+   "value": 23623.4,
+   "valueFormatted": "$23.62T",
    "unit": "billions of USD",
-   "asOf": "2026-10-01",
-   "asOfLabel": "Oct 2026",
+   "asOf": "2026-11-01",
+   "asOfLabel": "Nov 2026",
    "source": "Federal Reserve via FRED M2SL",
    "frequency": "monthly",
    "seriesId": "M2SL",
@@ -6826,7 +6834,11 @@
     },
     {
      "date": "2026-10-01",
-     "value": 23532.8
+     "value": 23532.1
+    },
+    {
+     "date": "2026-11-01",
+     "value": 23623.4
     }
    ]
   },
@@ -15955,8 +15967,8 @@
    "key": "vehicle-sales",
    "name": "Light Vehicle Sales",
    "section": "Spending & Discretionary",
-   "value": 16.213,
-   "valueFormatted": "16.21M",
+   "value": 16.205,
+   "valueFormatted": "16.20M",
    "unit": "millions of units, annual rate",
    "asOf": "2026-11-01",
    "asOfLabel": "Nov 2026",
@@ -16735,15 +16747,15 @@
     },
     {
      "date": "2026-01-01",
-     "value": 15.357
+     "value": 15.345
     },
     {
      "date": "2026-02-01",
-     "value": 15.935
+     "value": 15.923
     },
     {
      "date": "2026-03-01",
-     "value": 16.449
+     "value": 16.437
     },
     {
      "date": "2026-04-01",
@@ -16775,7 +16787,7 @@
     },
     {
      "date": "2026-11-01",
-     "value": 16.213
+     "value": 16.205
     }
    ]
   },
@@ -16783,11 +16795,11 @@
    "key": "durable-goods",
    "name": "PCE Durable Goods",
    "section": "Spending & Discretionary",
-   "value": 2440.9,
-   "valueFormatted": "$2.44T",
+   "value": 2447.0,
+   "valueFormatted": "$2.45T",
    "unit": "billions of USD, annual rate",
-   "asOf": "2026-10-01",
-   "asOfLabel": "Oct 2026",
+   "asOf": "2026-11-01",
+   "asOfLabel": "Nov 2026",
    "source": "BEA via FRED PCEDG",
    "frequency": "monthly",
    "seriesId": "PCEDG",
@@ -17587,19 +17599,23 @@
     },
     {
      "date": "2026-07-01",
-     "value": 2392.5
+     "value": 2396.6
     },
     {
      "date": "2026-08-01",
-     "value": 2445.6
+     "value": 2446.3
     },
     {
      "date": "2026-09-01",
-     "value": 2447.3
+     "value": 2448.6
     },
     {
      "date": "2026-10-01",
-     "value": 2440.9
+     "value": 2428
+    },
+    {
+     "date": "2026-11-01",
+     "value": 2447
     }
    ]
   },
@@ -24279,7 +24295,7 @@
     },
     {
      "date": "2026-09-01",
-     "value": 5224416
+     "value": 5218244.56
     },
     {
      "date": "2026-10-01",
@@ -25103,7 +25119,7 @@
     },
     {
      "date": "2026-09-01",
-     "value": 1368453
+     "value": 1364235.38
     },
     {
      "date": "2026-10-01",
@@ -25927,7 +25943,7 @@
     },
     {
      "date": "2026-09-01",
-     "value": 3855963
+     "value": 3854009.18
     },
     {
      "date": "2026-10-01",
