@@ -2,7 +2,7 @@
  "feed": "Trifecta Consumer Health Statistics",
  "url": "https://trifectasignals.com/consumer-health",
  "endpoint": "https://trifectasignals.com/consumer-health-data.json",
- "generatedAt": "2026-12-23T17:06:31Z",
+ "generatedAt": "2026-12-24T17:02:51Z",
  "note": "Values are as published by the source agencies and are the latest published observations; the agencies revise their figures on their own schedules.",
  "statistics": [
   {
@@ -6814,7 +6814,7 @@
     },
     {
      "date": "2026-05-01",
-     "value": 22980.8
+     "value": 22980.7
     },
     {
      "date": "2026-06-01",
@@ -8502,8 +8502,8 @@
    "value": 181000.0,
    "valueFormatted": "181,000",
    "unit": "claims per week",
-   "asOf": "2026-12-12",
-   "asOfLabel": "Week ending Dec 12, 2026",
+   "asOf": "2026-12-19",
+   "asOfLabel": "Week ending Dec 19, 2026",
    "source": "U.S. Dept. of Labor via FRED ICSA",
    "frequency": "weekly",
    "seriesId": "ICSA",
@@ -11003,6 +11003,10 @@
     },
     {
      "date": "2026-12-12",
+     "value": 181000
+    },
+    {
+     "date": "2026-12-19",
      "value": 181000
     }
    ]
