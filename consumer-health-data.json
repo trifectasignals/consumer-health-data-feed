@@ -2,7 +2,7 @@
  "feed": "Trifecta Consumer Health Statistics",
  "url": "https://trifectasignals.com/consumer-health",
  "endpoint": "https://trifectasignals.com/consumer-health-data.json",
- "generatedAt": "2026-12-24T17:02:51Z",
+ "generatedAt": "2026-12-25T17:05:39Z",
  "note": "Values are as published by the source agencies and are the latest published observations; the agencies revise their figures on their own schedules.",
  "statistics": [
   {
@@ -26847,11 +26847,11 @@
    "key": "mortgage-rate",
    "name": "30-Year Fixed Mortgage Rate",
    "section": "Credit Conditions",
-   "value": 7.15,
-   "valueFormatted": "7.15%",
+   "value": 7.21,
+   "valueFormatted": "7.21%",
    "unit": "percent",
-   "asOf": "2026-12-17",
-   "asOfLabel": "Week ending Dec 17, 2026",
+   "asOf": "2026-12-24",
+   "asOfLabel": "Week ending Dec 24, 2026",
    "source": "Freddie Mac PMMS via FRED MORTGAGE30US",
    "frequency": "weekly",
    "seriesId": "MORTGAGE30US",
@@ -29352,6 +29352,10 @@
     {
      "date": "2026-12-17",
      "value": 7.15
+    },
+    {
+     "date": "2026-12-24",
+     "value": 7.21
     }
    ]
   },
@@ -29359,11 +29363,11 @@
    "key": "mortgage-rate-15",
    "name": "15-Year Fixed Mortgage Rate",
    "section": "Credit Conditions",
-   "value": 6.55,
-   "valueFormatted": "6.55%",
+   "value": 6.59,
+   "valueFormatted": "6.59%",
    "unit": "percent",
-   "asOf": "2026-12-17",
-   "asOfLabel": "Week ending Dec 17, 2026",
+   "asOf": "2026-12-24",
+   "asOfLabel": "Week ending Dec 24, 2026",
    "source": "Freddie Mac PMMS via FRED MORTGAGE15US",
    "frequency": "weekly",
    "seriesId": "MORTGAGE15US",
@@ -31864,6 +31868,10 @@
     {
      "date": "2026-12-17",
      "value": 6.55
+    },
+    {
+     "date": "2026-12-24",
+     "value": 6.59
     }
    ]
   }
