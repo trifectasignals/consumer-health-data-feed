@@ -2,7 +2,7 @@
  "feed": "Trifecta Consumer Health Statistics",
  "url": "https://trifectasignals.com/consumer-health",
  "endpoint": "https://trifectasignals.com/consumer-health-data.json",
- "generatedAt": "2026-12-28T01:51:17Z",
+ "generatedAt": "2026-12-29T17:10:06Z",
  "note": "Values are as published by the source agencies and are the latest published observations; the agencies revise their figures on their own schedules.",
  "statistics": [
   {
@@ -18455,11 +18455,11 @@
    "key": "gasoline-prices",
    "name": "Average Gasoline Price",
    "section": "Spending & Discretionary",
-   "value": 3.324,
-   "valueFormatted": "$3.324",
+   "value": 3.318,
+   "valueFormatted": "$3.318",
    "unit": "USD per gallon",
-   "asOf": "2026-12-21",
-   "asOfLabel": "Week ending Dec 21, 2026",
+   "asOf": "2026-12-28",
+   "asOfLabel": "Week ending Dec 28, 2026",
    "source": "EIA via FRED GASREGW",
    "frequency": "weekly",
    "seriesId": "GASREGW",
@@ -20964,6 +20964,10 @@
     {
      "date": "2026-12-21",
      "value": 3.324
+    },
+    {
+     "date": "2026-12-28",
+     "value": 3.318
     }
    ]
   },
@@ -20971,11 +20975,11 @@
    "key": "diesel-prices",
    "name": "Average Diesel Price",
    "section": "Spending & Discretionary",
-   "value": 4.786,
-   "valueFormatted": "$4.786",
+   "value": 4.708,
+   "valueFormatted": "$4.708",
    "unit": "USD per gallon",
-   "asOf": "2026-12-21",
-   "asOfLabel": "Week ending Dec 21, 2026",
+   "asOf": "2026-12-28",
+   "asOfLabel": "Week ending Dec 28, 2026",
    "source": "EIA via FRED GASDESW",
    "frequency": "weekly",
    "seriesId": "GASDESW",
@@ -23480,6 +23484,10 @@
     {
      "date": "2026-12-21",
      "value": 4.786
+    },
+    {
+     "date": "2026-12-28",
+     "value": 4.708
     }
    ]
   },
