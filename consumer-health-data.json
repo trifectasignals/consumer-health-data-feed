@@ -2,7 +2,7 @@
  "feed": "Trifecta Consumer Health Statistics",
  "url": "https://trifectasignals.com/consumer-health",
  "endpoint": "https://trifectasignals.com/consumer-health-data.json",
- "generatedAt": "2026-12-29T17:10:06Z",
+ "generatedAt": "2027-01-01T17:02:57Z",
  "note": "Values are as published by the source agencies and are the latest published observations; the agencies revise their figures on their own schedules.",
  "statistics": [
   {
@@ -8499,11 +8499,11 @@
    "key": "jobless-claims",
    "name": "Initial Jobless Claims",
    "section": "Employment",
-   "value": 181000.0,
-   "valueFormatted": "181,000",
+   "value": 188000.0,
+   "valueFormatted": "188,000",
    "unit": "claims per week",
-   "asOf": "2026-12-19",
-   "asOfLabel": "Week ending Dec 19, 2026",
+   "asOf": "2026-12-26",
+   "asOfLabel": "Week ending Dec 26, 2026",
    "source": "U.S. Dept. of Labor via FRED ICSA",
    "frequency": "weekly",
    "seriesId": "ICSA",
@@ -11003,11 +11003,15 @@
     },
     {
      "date": "2026-12-12",
-     "value": 181000
+     "value": 180000
     },
     {
      "date": "2026-12-19",
-     "value": 181000
+     "value": 182000
+    },
+    {
+     "date": "2026-12-26",
+     "value": 188000
     }
    ]
   },
@@ -26855,11 +26859,11 @@
    "key": "mortgage-rate",
    "name": "30-Year Fixed Mortgage Rate",
    "section": "Credit Conditions",
-   "value": 7.21,
-   "valueFormatted": "7.21%",
+   "value": 7.25,
+   "valueFormatted": "7.25%",
    "unit": "percent",
-   "asOf": "2026-12-24",
-   "asOfLabel": "Week ending Dec 24, 2026",
+   "asOf": "2026-12-31",
+   "asOfLabel": "Week ending Dec 31, 2026",
    "source": "Freddie Mac PMMS via FRED MORTGAGE30US",
    "frequency": "weekly",
    "seriesId": "MORTGAGE30US",
@@ -29364,6 +29368,10 @@
     {
      "date": "2026-12-24",
      "value": 7.21
+    },
+    {
+     "date": "2026-12-31",
+     "value": 7.25
     }
    ]
   },
@@ -29371,11 +29379,11 @@
    "key": "mortgage-rate-15",
    "name": "15-Year Fixed Mortgage Rate",
    "section": "Credit Conditions",
-   "value": 6.59,
-   "valueFormatted": "6.59%",
+   "value": 6.63,
+   "valueFormatted": "6.63%",
    "unit": "percent",
-   "asOf": "2026-12-24",
-   "asOfLabel": "Week ending Dec 24, 2026",
+   "asOf": "2026-12-31",
+   "asOfLabel": "Week ending Dec 31, 2026",
    "source": "Freddie Mac PMMS via FRED MORTGAGE15US",
    "frequency": "weekly",
    "seriesId": "MORTGAGE15US",
@@ -31880,6 +31888,10 @@
     {
      "date": "2026-12-24",
      "value": 6.59
+    },
+    {
+     "date": "2026-12-31",
+     "value": 6.63
     }
    ]
   }
